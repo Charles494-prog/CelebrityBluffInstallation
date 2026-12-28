@@ -77,7 +77,8 @@ figcaption { max-width: 42ch; grid-column: 1 / -1; margin-top: 20px; font-size: 
 .rundown { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 48px; margin-top: clamp(48px, 6vw, 80px); padding-block: 32px; border-block: 1px solid var(--line); }
 .rundown h3 { font: 1.9rem/1.2 var(--loud); }
 .rundown p { margin-top: 8px; color: var(--soft); }
-.rundown a { padding-block: 10px; font-size: 1.15rem; font-weight: 650; }
+.rundown ul { margin: 0; padding: 0; list-style: none; }
+.rundown a { display: inline-block; padding-block: 10px; font-size: 1.15rem; font-weight: 650; }
 .rundown a:hover { color: #fff; }
 
 .jackpot { position: relative; display: grid; align-items: center; overflow: hidden; }
