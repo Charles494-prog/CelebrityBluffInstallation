@@ -97,6 +97,7 @@ figcaption { max-width: 42ch; grid-column: 1 / -1; margin-top: 20px; font-size: 
 .needs h2 img { height: 1.3em; width: auto; }
 .claims { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(28px, 4vw, 64px); margin-top: 36px; padding: 0; list-style: none; }
 .claims li { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 24px; align-items: center; padding: 26px 0; border-top: 1px solid var(--line); }
+.claims li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .claims h3 { font-size: 1.2rem; font-weight: 650; line-height: 1.35; }
 .claims p { margin-top: 4px; color: var(--soft); }
 .stamp { width: 116px; height: 46px; rotate: -8deg; }
