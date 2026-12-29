@@ -19,3 +19,28 @@ if (/^https:\/\/\S+$/.test(source)) {
     line.hidden = false;
   });
 }
+
+function select(node) {
+  const range = document.createRange();
+  range.selectNodeContents(node);
+  getSelection().removeAllRanges();
+  getSelection().addRange(range);
+}
+
+document.querySelectorAll('[data-copy]').forEach((button) => {
+  const source = document.getElementById(button.dataset.copy);
+  let timer = 0;
+  button.setAttribute('aria-live', 'polite');
+  button.addEventListener('click', async () => {
+    let text = 'Copied';
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+    } catch {
+      select(source);
+      text = 'Selected: press Ctrl + C';
+    }
+    button.textContent = text;
+    clearTimeout(timer);
+    timer = setTimeout(() => { button.textContent = 'Copy'; }, 3_000);
+  });
+});

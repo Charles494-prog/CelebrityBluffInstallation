@@ -90,6 +90,7 @@
           <ul>
             <li><a href="celebrity-bluff-program-rundown.pdf" download>Program rundown for the host (PDF)</a></li>
             <li><a href="celebrity-bluff-controller-help.pdf" download>Controller help with pictures (PDF)</a></li>
+            <li><a href="celebrity-bluff-fact-or-bluff-paper.pdf" download>FACT or BLUFF paper to print (PDF)</a></li>
           </ul>
         </div>
       </section>
@@ -207,7 +208,17 @@
               <p class="stop"><strong>To stop:</strong> close the black window.</p>
             </article>
             <article class="for-linux" aria-labelledby="linux-title">
-              <h3 id="linux-title">Linux, step by step</h3>
+              <h3>Linux, the fast way: copy and paste</h3>
+              <p>This downloads the game, puts it in a folder named Celebrity-Bluff in your home folder, and installs it. Press <strong>Copy</strong>, open the Terminal, paste with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>, and press <kbd>Enter</kbd>.</p>
+              <div class="copy">
+                <pre id="script-all" tabindex="0" aria-label="Script that downloads and installs the game"><code>mkdir -p "$HOME/Celebrity-Bluff" &amp;&amp; cd "$HOME/Celebrity-Bluff" &amp;&amp;
+curl -fL -o Celebrity-Bluff.zip https://github.com/Charles494-prog/CelebrityBluff1-1Replica/releases/latest/download/Celebrity-Bluff.zip &amp;&amp;
+python3 -m zipfile -e Celebrity-Bluff.zip . &amp;&amp;
+bash launch/celebrity-bluff.sh install</code></pre>
+                <button type="button" data-copy="script-all">Copy</button>
+              </div>
+              <p>Then open <strong>Celebrity Bluff</strong> from your apps.</p>
+              <h3 id="linux-title">Or Linux, step by step</h3>
               <ol class="shown">
               <li>
                 <div class="pic desk" aria-hidden="true"><span class="row"><i class="zip"></i>Celebrity-Bluff.zip</span><div class="menu"><span class="">Open</span><span class="on">Extract Here<i class="tap"></i></span><span class="">Copy</span></div></div>
@@ -221,8 +232,12 @@
               </li>
               <li>
                 <div class="pic " aria-hidden="true"><div class="win black"><b class="bar">Terminal</b><code>$ bash launch/celebrity-bluff.sh install</code></div></div>
-                <h4>Type this once</h4>
-                <p><code>bash launch/celebrity-bluff.sh install</code> Then press Enter and wait.</p>
+                <h4>Paste this once</h4>
+              <div class="copy">
+                <pre id="script-install" tabindex="0" aria-label="Command that installs the game"><code>bash launch/celebrity-bluff.sh install</code></pre>
+                <button type="button" data-copy="script-install">Copy</button>
+              </div>
+                <p>Then press Enter and wait.</p>
               </li>
               <li>
                 <div class="pic desk" aria-hidden="true"><span class="app on"><img src="pictures/app.webp" alt="" width="128" height="128" />Celebrity Bluff<i class="tap"></i></span></div>
