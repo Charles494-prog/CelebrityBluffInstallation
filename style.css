@@ -186,6 +186,15 @@ figcaption { max-width: 42ch; grid-column: 1 / -1; margin-top: 20px; font-size: 
 .phone { position: absolute; right: max(8%, calc(50% - 165px)); bottom: max(10px, calc(50% - 90px)); width: 78px; padding: 18px 8px; border: 5px solid #111; border-radius: 14px; background: #303848; }
 .phone svg { width: 48px; padding: 3px; outline: 3px solid var(--yellow); outline-offset: 3px; }
 .stop { margin-top: 22px; }
+.try { padding-top: var(--gap); }
+.try .first { margin-top: 18px; }
+.try ul { display: grid; gap: 14px; margin-top: 32px; padding: 0; list-style: none; }
+.try li { position: relative; }
+.try label { display: block; padding: 20px 24px 20px 72px; border: 2px solid #cdb6bd; border-radius: 14px; cursor: pointer; }
+.try label > strong:first-child { display: block; margin-bottom: 2px; font-size: 1.18rem; line-height: 1.35; }
+.try input { position: absolute; left: 24px; top: 22px; width: 26px; height: 26px; margin: 0; accent-color: #96130f; cursor: pointer; }
+.try input:checked + label { border-color: #96130f; }
+.try input:focus-visible { outline: 3px solid #96130f; outline-offset: 3px; }
 .help { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: 28px clamp(28px, 5vw, 80px); padding-block: var(--gap); }
 details { border-top: 1px solid #cdb6bd; }
 details:last-child { border-bottom: 1px solid #cdb6bd; }
